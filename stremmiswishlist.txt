@@ -1381,8 +1381,8 @@ dimwishlist:item=3623686757&perks=3643424744,1089671869,2589407652
 dimwishlist:item=3623686757&perks=3643424744,1439600632,2589407652
 
 
-// The Hothead - The Hothead / 5 of 5 (pve)
-//notes: A-Tier | masterwork: handling, reload tags:pve
+// The Hothead - The Hothead 5 of 5 (pve)
+//notes: A-Tier; masterwork: handling, reload tags:pve
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,1089671869,2697390518
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,1439600632,2697390518
@@ -1394,8 +1394,8 @@ dimwishlist:item=3960301269&perks=3525010810,3796465595,3300816228,1089671869,26
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3300816228,1439600632,2697390518
 
 
-// The Hothead - The Hothead / 3 of 5 (pve)
-//notes: A-Tier | masterwork: handling, reload tags:pve
+// The Hothead - The Hothead 3 of 5 (pve)
+//notes: A-Tier; masterwork: handling, reload tags:pve
 dimwishlist:item=3960301269&perks=3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3987942396,1089671869,2697390518
 dimwishlist:item=3960301269&perks=3987942396,1439600632,2697390518
