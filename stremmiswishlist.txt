@@ -1,7 +1,8 @@
 title:Stremmi's Selection
 
 
-// The Hothead (pve roll)
+// The Hothead (pve first choice roll)
+// 
 //notes: A-Tier masterwork: handling, reload
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,1089671869,2697390518
@@ -14,7 +15,8 @@ dimwishlist:item=3960301269&perks=3525010810,3796465595,3300816228,1089671869,26
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3300816228,1439600632,2697390518
 
 
-// The Hothead (pve roll, any barrel, any mag)
+// The Hothead (pve backup roll)
+// any barrel, any mag
 //notes: A-Tier masterwork: handling, reload
 dimwishlist:item=3960301269&perks=3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3987942396,1089671869,2697390518
@@ -26,3 +28,11 @@ dimwishlist:item=3960301269&perks=3300816228,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3300816228,1089671869,2697390518
 dimwishlist:item=3960301269&perks=3300816228,1439600632,2697390518
 
+
+// The Comedian (Adept) (PvE backup roll)
+// Any barrel, Any mag, (Lead From Gold, Subsistence), (Vorpal Weapon, Trench Barrel)
+//notes:Inspired by DMB Player Versus Enemies Podcast 12. PvE backup roll for general use. Bad stats generally, and sub-optimal damage output as at Season 16 - rapid fire subtypes are generally better picks. If you want to tuck one away in case Aggressive frame shotguns get some love, or there's an anti-Champion mod around, choose your preference in barrel and mag perks, and add something that helps with ammo economy and additional damage from your trait columns. Recommended MW: Handling or Reload Speed, with Backup Mag or damage-boosting (Adept Big Ones or Taken Spec) mod.
+dimwishlist:item=2443900757&perks=1556840489,1546637391
+dimwishlist:item=2443900757&perks=1820235745,1546637391
+dimwishlist:item=2443900757&perks=1556840489,2360754333
+dimwishlist:item=2443900757&perks=1820235745,2360754333
