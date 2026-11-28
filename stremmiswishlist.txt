@@ -1,9 +1,5 @@
 title:Stremmi's Selection
 
-// Blast Furnace - Blast Furnace PvE ()
-//notes: #pve (MW: stability, handling, reload)
-dimwishlist:item=52683113&perks=3891536761,3640170453
-
 
 // The Hothead (pve roll)
 //notes: A-Tier masterwork: handling, reload
