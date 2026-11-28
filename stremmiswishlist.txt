@@ -3,7 +3,7 @@ title:Stremmi's Selection
 
 // The Hothead (pve first choice roll)
 // 
-//notes: masterwork: handling, reload
+//notes: TierA (pve first choice roll) masterwork: handling, reload
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,1089671869,2697390518
 dimwishlist:item=3960301269&perks=3525010810,3796465595,3987942396,1439600632,2697390518
@@ -17,7 +17,7 @@ dimwishlist:item=3960301269&perks=3525010810,3796465595,3300816228,1439600632,26
 
 // The Hothead (pve backup roll)
 // any barrel, any mag
-//notes: masterwork handling, reload
+//notes: TierA (pve backup roll) masterwork: handling, reload
 dimwishlist:item=3960301269&perks=3987942396,3764420437,2697390518
 dimwishlist:item=3960301269&perks=3987942396,1089671869,2697390518
 dimwishlist:item=3960301269&perks=3987942396,1439600632,2697390518
